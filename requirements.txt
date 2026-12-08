@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+lightgbm>=4.0
+statsmodels>=0.14
+matplotlib>=3.8
+openpyxl>=3.1
+pyarrow>=15
+fsspec>=2024.2
+aiohttp>=3.9
+pysentiment2>=0.1
+sentence-transformers>=3.0
+torch>=2.2

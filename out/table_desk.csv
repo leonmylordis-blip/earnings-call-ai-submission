@@ -1,0 +1,3 @@
+groups,numbers_top_up_%,numbers_bottom_down_%,numbers_spread_pp,numbers_n_top,numbers_n_bottom,with_call_top_up_%,with_call_bottom_down_%,with_call_spread_pp,with_call_n_top,with_call_n_bottom,edge_best_pp,edge_likely_pp,numbers_spread_usd,with_call_spread_usd,edge_best_usd,edge_likely_usd
+Top vs. bottom fifth,66.064,65.556,4.042,2266,2250,69.715,65.964,4.558,2242,2277,0.516,0.172,404231.658,455791.757,51560.099,17186.7
+Top vs. bottom tenth,67.128,64.598,4.349,1156,1144,72.276,69.606,5.781,1147,1168,1.431,0.477,434935.272,578057.199,143121.927,47707.309

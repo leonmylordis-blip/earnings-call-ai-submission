@@ -1,0 +1,10 @@
+calls,layer,rank_IC,IC_t,R2oos_%,gain_t
+All calls,Numbers only,0.2961,25.6794,8.151,
+All calls,+ scripted remarks,0.3129,26.0898,9.2841,5.7059
+All calls,+ live Q&A,0.3302,30.2641,10.4723,4.4972
+After-close calls,Numbers only,0.3197,16.8389,9.3853,
+After-close calls,+ scripted remarks,0.3361,17.0375,10.4967,1.6919
+After-close calls,+ live Q&A,0.3685,17.3282,12.4527,3.926
+Morning calls,Numbers only,0.2868,21.6998,7.5752,
+Morning calls,+ scripted remarks,0.3034,22.3838,8.7179,4.4282
+Morning calls,+ live Q&A,0.3165,25.5803,9.5962,2.6758

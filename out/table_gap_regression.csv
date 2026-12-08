@@ -1,0 +1,16 @@
+,coef,t
+const,0.073,1.002
+surprise,2.241,26.982
+rev1m,-0.244,-2.909
+mom12,-0.164,-1.696
+size,-0.133,-1.663
+tone_prep,0.259,2.734
+tone_ans,0.239,1.719
+tone_q,0.648,7.192
+neg_ans,0.183,1.572
+unc_ans,0.089,1.17
+nonanswer,0.08,2.116
+evasion_emb,-0.166,-2.393
+tone_prep_chg,0.633,7.026
+tone_ans_chg,0.329,3.093
+tone_q_chg,0.36,4.494
