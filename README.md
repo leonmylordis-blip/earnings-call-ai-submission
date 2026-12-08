@@ -1,4 +1,4 @@
-# How fast does the market read an earnings call?
+# Read the Call, Beat the Open: An AI Edge in Earnings Calls
 
 AI for Finance (MiF AG-1) capstone, Type A: applied project with real data.
 
